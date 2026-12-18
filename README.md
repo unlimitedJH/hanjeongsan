@@ -5,7 +5,9 @@
 
 ## 내려받기
 
-👉 **[최신판 내려받기 (Releases)](../../releases/latest)** — `hanjeongsan.html` 파일 하나만 받으면 됩니다.
+👉 **[내려받기 페이지](https://unlimitedjh.github.io/hanjeongsan/)** — 「내려받기」 버튼을 누르면 파일 하나(`hanjeongsan.html`, 약 13MB)가 받아집니다.
+
+또는 이 저장소의 [hanjeongsan.html](hanjeongsan.html)을 열고 오른쪽 위 ⬇(Download raw file) 버튼을 누르세요.
 
 ## 특징
 
