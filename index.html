@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>한정산 — 여비 자동 정산기 v3.11</title>
+<title>한정산 — 여비 자동 정산기 v3.14</title>
 <style>
 body{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#1d2a38;line-height:1.7}
 h1{color:#16395e;margin-bottom:0} .sub{color:#5b6b7d;margin-top:2px}
@@ -16,6 +16,9 @@ a.p{background:#1f6fb2;color:#fff;font-size:1.08rem} a.s{border:1px solid #1f6fb
 .upg{border:3px solid #d9822b;border-radius:12px;padding:16px 22px;background:#fff8ef;margin-top:26px}
 .upg h2{border:0;margin:0 0 8px;padding:0;color:#a3530a;font-size:1.3rem}
 .upg ol>li{margin:8px 0} .upg b.hl{background:#ffe2b8;padding:0 3px}
+.lim{border:2px solid #b3261e;border-radius:12px;padding:14px 22px;background:#fff6f5;margin-top:26px}
+.lim h2{border:0;margin:0 0 4px;padding:0;color:#b3261e;font-size:1.25rem} .lim h3{margin:14px 0 2px;font-size:1rem;color:#7a1c16} .lim ul{margin:4px 0;padding-left:22px} .lim li{margin:4px 0}
+.new h3{margin:14px 0 2px;font-size:1rem;color:#16395e}
 .ch{list-style:none;padding:0;margin:6px 0} .ch li{margin:7px 0;padding-left:64px;text-indent:-64px}
 .tag{display:inline-block;width:54px;text-indent:0;text-align:center;color:#fff;border-radius:6px;font-size:.78rem;margin-right:10px;padding:1px 0}
 details{border:1px solid #dbe5ef;border-radius:10px;padding:8px 14px;margin:8px 0} summary{cursor:pointer;font-weight:700;color:#16395e}
@@ -34,10 +37,29 @@ ul.x li{margin:4px 0} table{border-collapse:collapse;width:100%;font-size:.92rem
 <li>망간자료전송으로 업무망 PC에 옮깁니다.</li>
 <li>업무망 PC에서 옮긴 파일을 <b>크롬으로 엽니다.</b> 설치도 로그인도 없습니다.</li></ol></div>
 
-<div class="btns"><a class="b p" href="hanjeongsan.html" download="한정산_여비자동정산기_v3.11.html">⬇ 최신판 내려받기 (v3.11)</a>
-<a class="b s" href="hanjeongsan.html">바로 열어 보기</a><span class="ver">v3.11 · 2026-12-17 공개</span></div>
+<div class="btns"><a class="b p" href="hanjeongsan.html" download="한정산_여비자동정산기_v3.14.html">⬇ 최신판 내려받기 (v3.14)</a>
+<a class="b s" href="hanjeongsan.html">바로 열어 보기</a><span class="ver">v3.14 · 2026-12-23 공개</span></div>
 
-<div class="new"><h2>최신판 v3.11 — 자가용 이용 증빙</h2><div class="d">2026-12-17</div><ul class="ch"><li><span class="tag" style="background:#1f6fb2">새 기능</span>교통수단이 「자가용 — 철도·버스 운임 기준」인 사람에게 「자가용 이용 증빙」 칸이 생깁니다. 하이패스·통행료·주유 영수증을 여러 장 놓으면 종류·날짜·금액을 읽어 채웁니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>자가용 이용 증빙은 엑셀 증빙 시트의 그 사람 쪽에 「자가용 이용 증빙 ①②…」로 붙고, 「폴더로 저장」에도 파일로 들어갑니다. 금액은 참고로만 적고 지급액·ERP 송장에는 넣지 않습니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>「영수증 한꺼번에 놓기」에 넣은 통행료·주유 영수증은 그 사람이 운임 기준 자가용이면 이용 증빙 칸으로 갑니다</li><li><span class="tag" style="background:#2e7d4f">개선</span>운임 기준 자가용인데 이용 증빙이 없으면 「제출 전 점검」이 알려 줍니다. 이용 백서 3.2 자가용 상황, 4장·5장, 따라 하기 「교통수단」 설명을 고쳤습니다</li></ul></div>
+<div class="new"><h2>최신판 v3.14 — 지난 공개판(v3.11)에서 바뀐 것</h2><h3>v3.14 — 한계·주의사항 안내 <span class="ver">(2026-12-23)</span></h3><ul class="ch"><li><span class="tag" style="background:#1f6fb2">새 기능</span>이용 백서 8장에 「영수증 자동 인식의 한계」와 「쓸 때 주의할 것」을 넣었습니다. 읽지 못하는 사진, 직접 확인할 항목, 저장 자료 백업, 계산 기준일을 적었습니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>③ 영수증 놓는 곳에 주의 문구와 「한계·주의사항 보기」 버튼을 넣었습니다</li></ul><h3>v3.13 — 영수증 인식 고도화 <span class="ver">(2026-12-22)</span></h3><ul class="ch"><li><span class="tag" style="background:#2e7d4f">개선</span>영수증을 더 잘 읽습니다. 사진에서 종이를 찾아 반듯하게 펴고, 확실하지 않으면 다르게 다듬어 최대 네 번까지 읽은 뒤 여러 번 나온 값을 씁니다. 합계 줄은 크게 잘라 다시 읽고, 공급가액과 부가세를 더해 합계가 맞는지 셈해 봅니다</li><li><span class="tag" style="background:#2e7d4f">개선</span>손에 들고 찍은 사진, 그림자 진 사진, 옆으로 눕거나 거꾸로 된 사진, 금액에 색 도장이 찍힌 영수증, 연도를 두 자리로 적은 전표를 읽습니다</li><li><span class="tag" style="background:#8a5a00">고침</span>부가세를 뺀 금액이나 승인금액을 합계로 넣고 「인식 완료」로 표시하던 것을 고쳤습니다. 승인금액과 합계가 다르면 두 금액을 알려 줍니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>승인번호나 날짜, 역 이름이 또렷하지 않으면 까닭을 적어 확인하도록 알려 줍니다</li><li><span class="tag" style="background:#2e7d4f">개선</span>상태가 나쁜 사진은 여러 번 읽느라 한 장에 30초 가까이 걸릴 수 있습니다. 이용 백서 3장(인식 문제 상황 3개 추가)과 4장, 따라 하기를 고쳤습니다</li></ul><h3>v3.12 — 장기체재 일비 감액·KTX 운임표 <span class="ver">(2026-12-22)</span></h3><ul class="ch"><li><span class="tag" style="background:#1f6fb2">새 기능</span>같은 곳에서 도착 다음 날부터 15일을 넘는 출장은 일비를 자동으로 감액합니다(15일 넘는 날 10%, 30일 넘는 날 20%, 60일 넘는 날 30%, 제15조①). 예) 20일 출장은 19.6일 490,000원. ②의 「같은 곳 장기체재」 체크로 끄고 켭니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>교통수단이 「자가용 — 철도·버스 운임 기준」이면 KTX 운임표(코레일 2026.9.1. 배포본, 29개 노선·89개 역)에서 출발역·도착역을 골라 하행·상행 운임을 넣습니다. 도착역은 출장지로 미리 고르고, 출발역은 기억합니다</li><li><span class="tag" style="background:#2e7d4f">개선</span>엑셀 일비 비고에 장기체재 감액 근거, 교통비 비고에 운임표 구간·경로가 적힙니다. 이용 백서 3장(장기체재 상황 추가)·7장·8장과 따라 하기 「교통수단」 설명을 고쳤습니다</li></ul></div>
+
+<div class="lim"><h2>한계점·주의사항</h2>
+<p style="margin:0">쓰기 전에 읽어 주세요. 도구 안에서는 「사용 안내」 8장에 같은 내용이 있습니다.</p>
+<h3>영수증 자동 인식의 한계</h3><ul><li>「인식 완료」는 여러 번 읽은 값이 서로 맞았다는 뜻이고, 원본과 같다는 보증은 아닙니다. 금액·날짜·승인번호를 원본과 대조해 주세요.</li>
+          <li>많이 비스듬하게 찍은 사진, 한 사진에 영수증 두 장 이상을 찍은 것은 읽지 못합니다. 한 장씩 위에서 반듯하게 찍어 다시 놓아 주세요.</li>
+          <li>구겨지거나 흐린 사진은 여러 번 읽느라 한 장에 30초 가까이 걸릴 수 있습니다. PC에 따라 더 걸릴 수도 있습니다.</li>
+          <li>승인번호는 한두 자리를 잘못 읽고도 안내가 뜨지 않는 경우가 드물게 있습니다.</li>
+          <li>영문 호텔 영수증과 조식이 포함된 숙박 영수증은 잘 읽지 못할 수 있습니다. 금액을 직접 확인해 넣어 주세요.</li>
+          <li>버스 승차권과 통행료 영수증은 실제 사진으로 충분히 시험하지 못했습니다. 처음 몇 건은 특히 꼼꼼히 봐 주세요.</li></ul>
+<h3>도구가 하지 않는 것</h3><ul>          <li>장기체재 중 다른 지역에 다녀온 기간 빼기(제15조②) — 일비 수량을 직접 고칩니다</li>
+          <li>운임표에 없는 구간, 버스·일반열차 운임 (자가용 운임 기준일 때 직접 입력)</li>
+          <li>자가용 연료비에 쓸 유가·연비 조회 (직접 확인해 입력)</li>
+          <li>국외 출장 (국내 출장만 계산합니다)</li>
+          <li>재택·온라인 교육출장 (여비 0원이라 정산 대상이 아니어서 읽지 않습니다)</li>
+          <li>이름이 가려진(김*늘) 영수증의 주인 찾기 — 「한꺼번에 놓기」에서 이름 버튼으로 골라 주세요</li>
+          <li>지급신청서의 바뀐 출장 일정·작성일, 사유서의 서명 — 엑셀에서 채웁니다</li></ul>
+<h3>쓸 때 주의할 것</h3><ul><li>부서 명단·ERP 설정·출장 목록은 이 PC의 크롬 안에만 저장됩니다. 크롬에서 쿠키·사이트 데이터를 지우면 함께 사라지니 「설정 꾸러미 내보내기」와 「백업 파일 내보내기」를 가끔 해 두세요.</li>
+          <li>여비규칙(2026. 4. 7. 개정)과 KTX 운임표(2026. 9. 1. 배포본)를 기준으로 계산합니다. 그 뒤에 바뀐 규정과 운임은 들어 있지 않습니다.</li>
+          <li>계산 결과는 제출 전에 정산 담당자가 확인해야 하며, 최종 책임도 정산 담당자에게 있습니다.</li></ul></div>
 
 <div class="upg"><h2>⚠ 새 버전으로 바꾸는 방법 — 꼭 읽어 주세요</h2>
 <ol>
@@ -63,11 +85,11 @@ ul.x li{margin:4px 0} table{border-collapse:collapse;width:100%;font-size:.92rem
 </ul>
 
 <h2>지난 업데이트</h2>
+<details><summary>v3.11 — 자가용 이용 증빙 <span class="ver">(2026-12-17)</span></summary><ul class="ch"><li><span class="tag" style="background:#1f6fb2">새 기능</span>교통수단이 「자가용 — 철도·버스 운임 기준」인 사람에게 「자가용 이용 증빙」 칸이 생깁니다. 하이패스·통행료·주유 영수증을 여러 장 놓으면 종류·날짜·금액을 읽어 채웁니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>자가용 이용 증빙은 엑셀 증빙 시트의 그 사람 쪽에 「자가용 이용 증빙 ①②…」로 붙고, 「폴더로 저장」에도 파일로 들어갑니다. 금액은 참고로만 적고 지급액·ERP 송장에는 넣지 않습니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>「영수증 한꺼번에 놓기」에 넣은 통행료·주유 영수증은 그 사람이 운임 기준 자가용이면 이용 증빙 칸으로 갑니다</li><li><span class="tag" style="background:#2e7d4f">개선</span>운임 기준 자가용인데 이용 증빙이 없으면 「제출 전 점검」이 알려 줍니다. 이용 백서 3.2 자가용 상황, 4장·5장, 따라 하기 「교통수단」 설명을 고쳤습니다</li></ul></details>
 <details><summary>v3.10 — 사용 안내를 이용 백서로 <span class="ver">(2026-12-17)</span></summary><ul class="ch"><li><span class="tag" style="background:#2e7d4f">개선</span>「사용 안내」를 장 번호가 붙은 이용 백서로 바꿨습니다 — 개요, 빠른 시작, 상황별 이용 방법, 영수증, 엑셀, 출장 목록, 계산 기준, 확인할 것, 찾아보기</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>상황별 이용 방법 50가지 — 출장 시작·교통비·숙박비·일비·식비·취소·인식 문제·제출·ERP·설정으로 나누고, 상황마다 「상황 → 이렇게 하세요 → 결과 → 근거」 순서로 정리했습니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>안내 검색 — 맨 위 칸에 쓰는 말 그대로 넣으면 비슷한 말까지 찾습니다(자차 → 자가용, 톨비 → 통행료, 호텔 → 숙박). 찾은 말은 노란색으로 표시하고, 누르면 그 자리로 갑니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>「9. 찾아보기」 — 자주 찾는 말과 해당 상황을 한 표에 모았습니다</li></ul></details>
 <details><summary>v3.9 — 실물 영수증 인식 개선 <span class="ver">(2026-12-15)</span></summary><ul class="ch"><li><span class="tag" style="background:#8a5a00">고침</span>세로로 긴 앱 화면 캡처(왼쪽 항목·오른쪽 값)를 옆으로 누운 영수증으로 잘못 보고 돌려 버리던 것을 고쳤습니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>다크모드(어두운 배경) 화면 캡처도 읽습니다</li><li><span class="tag" style="background:#8a5a00">고침</span>승차권 구간 시각 끝자리를 잘못 읽으면 구간 전체를 버리던 것, 카드 전표의 「400, ㅁ00월」처럼 0·원을 잘못 읽는 것, 「합계」를 「합제」로 읽는 것, 상호를 「상후」로 읽는 것을 고쳤습니다</li></ul></details>
 <details><summary>v3.8 — 붙임 건너뛰기·예산과목 자동 선택 <span class="ver">(2026-12-11)</span></summary><ul class="ch"><li><span class="tag" style="background:#1f6fb2">새 기능</span>전자결재에서 내려받은 붙임 문서(Attach01_… 파일, 한글 파일)를 명령서와 함께 놓으면 읽지 않고 건너뜁니다. 출장자 표도 「출장명령서」 글자도 없는 PDF도 붙임으로 봅니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>명령서 출장자 표의 「회계/비용부서」를 읽어 ERP 예산과목을 맞는 것으로 자동으로 고릅니다. 맞는 예산과목이 설정에 없거나 출장자마다 회계가 다르면 알려 줍니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>명령서의 출장구분(국내출장·근무지내출장)과 고른 출장 종류가 다르면 경고합니다</li></ul></details>
 <details><summary>v3.7 — 영수증 기울기 자동 보정 <span class="ver">(2026-12-09)</span></summary><ul class="ch"><li><span class="tag" style="background:#1f6fb2">새 기능</span>기울어진 영수증 사진을 읽기 전에 자동으로 반듯하게 돌립니다(±25°, 옆으로 누운 사진 포함). 금액을 못 찾으면 거꾸로 찍힌 것으로 보고 뒤집어 한 번 더 읽습니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>인쇄가 흐리거나 화질이 낮은 영수증은 「확인 필요」로 표시하고 원본을 보고 확인하도록 안내합니다</li><li><span class="tag" style="background:#1f6fb2">새 기능</span>「확인 필요」 영수증에 「원본과 맞음」 버튼 — 원본과 대조한 뒤 누르면 확인 필요가 풀립니다</li><li><span class="tag" style="background:#8a5a00">고침</span>「50 , 000」처럼 숫자 사이에 띄어쓰기가 끼면 금액을 못 읽던 것, 체크인 날짜의 연도를 잘못 읽으면 체크아웃 날짜를 숙박일로 잡던 것을 고쳤습니다</li></ul></details>
-<details><summary>v3.6 — 교육출장 명령서 거르기 <span class="ver">(2026-12-08)</span></summary><ul class="ch"><li><span class="tag" style="background:#1f6fb2">새 기능</span>교육출장 명령서(재택·온라인 교육, 여비 0원)를 놓으면 「정산 대상 아님」 경고를 띄우고 읽지 않습니다 — 여러 개를 함께 놓으면 그 명령서만 빼고 나머지를 읽습니다</li></ul></details>
 
 <p class="note">해양환경공단 여비규칙(2026.4.7. 개정) 기준, 국내 출장만 계산합니다. 영수증 인식 결과는 반드시 원본과 대조하세요.</p>
 <p><a href="https://github.com/unlimitedJH/hanjeongsan">GitHub 저장소</a></p>
